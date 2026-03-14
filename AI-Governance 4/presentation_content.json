@@ -1,0 +1,32 @@
+{
+  "Slide 1: Problem & Purpose": [
+    "Challenge: TalentFlow requires faster hiring cycles but must avoid algorithmic discrimination.",
+    "Purpose: Deploy a candidate screening AI that shortlists applicants quickly without discarding fairness or human oversight.",
+    "Impact: Affects recruiters, hiring managers, and heavily impacts job candidates from diverse backgrounds."
+  ],
+  "Slide 2: Key Risks": [
+    "Fairness Risk: Historical ATS data may train the model to implicitly favor specific universities or genders, penalizing diversity.",
+    "Transparency Risk: Opaque scoring makes it impossible for recruiters to justify shortlists to candidates or regulators.",
+    "Reputational Risk: Unchecked automated rejections could lead to public backlash, candidate distrust, and discrimination lawsuits."
+  ],
+  "Slide 3: Bias Mitigation Plan": [
+    "Data-Level: Scrub proxy variables (e.g., zip codes) and statistically rebalance historical training distributions.",
+    "Model-Level: Enforce subgroup fairness constraints to equalize false-negative rates across demographics.",
+    "Process-Level: Human-in-the-loop (HITL) mandatory review for all borderline candidate scores."
+  ],
+  "Slide 4: Governance & Oversight": [
+    "Accountability: The VP of HR and Lead AI Engineer hold joint sign-off authority for the model's deployment.",
+    "Audit Processes: Independent quarterly algorithmic equity audits.",
+    "Documentation: Comprehensive Model Cards maintained and a formal candidate appeal pipeline logged for all rejections."
+  ],
+  "Slide 5: Expected Outcomes": [
+    "Efficiency: 40% reduction in manual resume screening time for recruiters.",
+    "Fairness: A guaranteed <5% variance in error rates across candidate demographic subgroups.",
+    "Transparency: 100% of internal shortlists will feature plain-text algorithmic explanations for the recruiter."
+  ],
+  "Slide 6: Open Questions & Next Steps": [
+    "Open Risk: How do we handle novel roles where historical training data does not exist?",
+    "Next Step 1: Launch a 30-day shadow-deployment pilot (model scores are hidden and compared against human recruiters).",
+    "Next Step 2: Establish the candidate appeals IT infrastructure before full go-live."
+  ]
+}

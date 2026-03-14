@@ -1,0 +1,26 @@
+{
+  "data_collection": [
+    {
+      "risk_id": "R1",
+      "description": "Customer transaction histories and browsing patterns might be collected without explicit, documented consent.",
+      "principle": "Privacy",
+      "mitigation": "Mandate clear, opt-in consent mechanisms and rigorous data provenance tracking before dataset creation."
+    }
+  ],
+  "modeling": [
+    {
+      "risk_id": "R2",
+      "description": "The predictive model may overfit to majority purchaser demographics, producing consistently poor or biased recommendations for minority groups.",
+      "principle": "Fairness",
+      "mitigation": "Conduct rigorous subgroup performance evaluations and apply bias-correction algorithms during model training."
+    }
+  ],
+  "deployment": [
+    {
+      "risk_id": "R3",
+      "description": "Concept drift over time might degrade model fairness, with automated systems continuing to scale biased outcomes without oversight.",
+      "principle": "Accountability",
+      "mitigation": "Install an automated drift-detection pipeline paired with strict human-in-the-loop review protocols for flagged anomalies."
+    }
+  ]
+}

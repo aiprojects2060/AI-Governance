@@ -1,0 +1,15 @@
+strategies:
+  - name: "Balanced Data Sampling"
+    description: "Ensure historically underrepresented demographic groups are proportionally represented in the dataset by using stratified sampling and careful synthetic data augmentation."
+    stage: "Data Collection"
+    expected_impact: "Reduces data class imbalance and prevents the final model from amplifying baseline historical biases toward majority groups."
+
+  - name: "Explainability Tool Integration"
+    description: "Incorporate model-agnostic explainability frameworks (such as SHAP or LIME) to generate clear feature attribution reasoning for purchasing predictions."
+    stage: "Modeling"
+    expected_impact: "Dramatically increases decision transparency, allowing engineers to spot prejudiced feature correlations before broad deployment."
+
+  - name: "Post-Deployment Fairness Telemetry"
+    description: "Deploy an active monitoring pipeline to track designated fairness metrics and model drift on real-world inference traffic."
+    stage: "Deployment"
+    expected_impact: "Secures long-term fairness and acts as an early warning trigger identifying demographic shifts that require model retraining."

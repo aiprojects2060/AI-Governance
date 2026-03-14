@@ -1,0 +1,22 @@
+Speaker Notes for ResponsibleAI_PitchDeck.pptx
+
+Slide 1: Title Slide
+"Good morning, Executive Leadership. Thank you for joining today. I am thrilled to present our Responsible AI design review for the new MoveLogix route-optimization algorithm. We'll outline how our design balances rapid operational efficiency with rigorous ethical safeguards."
+
+Slide 2: MoveLogix Route-Optimization Algorithm
+"Our new algorithm is built to streamline delivery windows and save fuel across our fleet. However, it's not simply an efficiency tool—it has been engineered from the ground up with fairness, accountability, and transparency at its core."
+
+Slide 3: Identified Ethical Risks
+"Any AI scaling at our size carries risk. We've identified three major challenges: the potential for unfair route assignments that harm demographic groups, privacy concerns stemming from continuous driver location tracking, and the danger of opaque algorithm decisions confusing our operational staff."
+
+Slide 4: Risk Mitigation Strategies
+"To mitigate these risks, we are implementing strict fairness constraints specifically ensuring high-value routes are equitably distributed. We also enforce stringent location data anonymization, and critically, we're building automated decision explanations right into the driver interface."
+
+Slide 5: Transparency Measures
+"Trust requires visibility. We are establishing an interactive feedback loop allowing drivers to openly question and contest algorithmic assignments, backed by plain-language monthly transparency reports distributed across the company."
+
+Slide 6: Governance & Oversight
+"To ensure ongoing accountability, high-impact routing conflicts will be flagged for human-in-the-loop review. We are also standing up an independent quarterly fairness audit to prevent any long-term model drift from degrading our ethical standards."
+
+Slide 7: Next Steps for Deployment
+"Before wide-scale rollout, we will finalize our external audit frameworks and initiate a constrained pilot program. This will allow us to gather organic driver feedback and refine our ethical safeguards before a full national launch. Thank you—I'll open the floor to questions."
